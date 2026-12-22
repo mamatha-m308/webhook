@@ -1,3 +1,7 @@
-System.out.println("hii");
-System.out.println("hii");
-System.out.println("helo");
+public class test {
+    public static void main(String[] args) {
+        System.out.println("hii");
+        System.out.println("hii");
+        System.out.println("helo");
+    }
+}
