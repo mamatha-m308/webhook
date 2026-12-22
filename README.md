@@ -1,6 +1,7 @@
 # webhook
 
 
+where.exe java
 
 winget install --id Cloudflare.cloudflared
 
