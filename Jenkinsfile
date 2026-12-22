@@ -11,8 +11,8 @@ pipeline {
 
         stage('Build & Execute Script') {
             steps {
-                echo 'Running first.py...'
-                bat '"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" test.py'
+                echo 'Running test.java....'
+                bat '"C:\\Program Files\\Common Files\\Oracle\\Java\\javapath\\java.exe" test.java'
             }
         }
 
